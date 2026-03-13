@@ -1,4 +1,4 @@
-PROJECT OVERVIEW
+📍 PROJECT OVERVIEW
 
 🎙️ Voice Task Tracker
 
@@ -102,7 +102,7 @@ voice_task_tracker
 
 
 
-ADVANCED TECHNIQUES USED - Debouncing & Create Portals
+📍ADVANCED TECHNIQUES USED - Debouncing & Create Portals
 
 1. Project Setup
 

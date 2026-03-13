@@ -64,6 +64,7 @@ State is managed with Redux Toolkit for predictable state updates.
 
 🏗️ System Architecture
 
+```bash
 Voice Input
      ↓
 Web Speech API
@@ -79,7 +80,7 @@ Date Parsing (chrono-node)
 MongoDB Database
      ↓
 Kanban UI + Email Notification
-
+```
 
 ## 📂 Project Structure
 

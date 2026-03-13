@@ -81,8 +81,9 @@ MongoDB Database
 Kanban UI + Email Notification
 
 
-📂 Project Structure
+## 📂 Project Structure
 
+```bash
 voice_task_tracker
 │
 ├── frontend
@@ -105,7 +106,7 @@ voice_task_tracker
 │   └── package.json
 │
 └── README.md
-
+```
 
 
 

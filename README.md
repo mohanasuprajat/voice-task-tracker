@@ -80,7 +80,9 @@ MongoDB Database
      ↓
 Kanban UI + Email Notification
 
+
 📂 Project Structure
+
 voice_task_tracker
 │
 ├── frontend

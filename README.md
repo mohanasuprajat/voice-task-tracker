@@ -1,3 +1,105 @@
+PROJECT OVERVIEW
+
+🎙️ Voice Task Tracker
+
+A voice-powered task management application that converts natural language speech into structured tasks using LLM-powered NLP and organizes them in a drag-and-drop Kanban board.
+
+Users can speak commands like:
+
+"Create a high priority task to submit the report tomorrow"
+
+The system automatically:
+
+Converts speech → text
+Uses LLM parsing to extract task details
+Normalizes dates using chrono-node
+Stores tasks in MongoDB
+Displays them in an interactive Kanban board UI
+
+🚀 Key Features
+
+🎤 Voice-to-Task Creation
+Speak natural language commands and convert them into structured tasks.
+
+🤖 AI-Powered NLP Parsing
+
+Uses Llama 3.1 (Together AI) to extract:
+
+Task title
+Priority
+Status
+Due date
+
+📅 Smart Date Parsing
+
+Relative dates like:
+
+"tomorrow"
+"next Monday"
+"in two days"
+
+are normalized using chrono-node.
+
+📌 Kanban Task Board
+
+Tasks can be moved across:
+
+To Do
+In Progress
+Done
+
+using drag-and-drop functionality.
+
+🔎 Debounced Task Search
+
+Search queries are optimized using debouncing to reduce API calls.
+
+📧 Email Notifications
+
+Users receive email alerts when tasks are created.
+
+⚡ Real-time UI Updates
+
+State is managed with Redux Toolkit for predictable state updates.
+
+🏗️ System Architecture
+
+Voice Input
+     ↓
+Web Speech API
+     ↓
+React Frontend
+     ↓
+Backend API (Express)
+     ↓
+LLM Parsing (Together AI - Llama 3.1)
+     ↓
+Date Parsing (chrono-node)
+     ↓
+MongoDB Database
+     ↓
+Kanban UI + Email Notification
+
+📂 Project Structure
+voice_task_tracker
+│
+├── frontend
+│   ├── components
+│   ├── redux
+│   ├── hooks
+│   └── pages
+│
+├── backend
+│   ├── routes
+│   ├── controllers
+│   ├── services
+│   └── utils
+│
+└── README.md
+
+
+
+
 ADVANCED TECHNIQUES USED - Debouncing & Create Portals
 
 1. Project Setup

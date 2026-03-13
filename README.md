@@ -86,16 +86,23 @@ Kanban UI + Email Notification
 voice_task_tracker
 │
 ├── frontend
-│   ├── components
-│   ├── redux
-│   ├── hooks
-│   └── pages
+│   ├── public
+│   ├── src
+│   │   ├── components
+│   │   ├── redux
+│   │   ├── hooks
+│   │   ├── pages
+│   │   └── App.jsx
+│   │
+│   └── package.json
 │
 ├── backend
 │   ├── routes
 │   ├── controllers
 │   ├── services
-│   └── utils
+│   ├── utils
+│   ├── server.js
+│   └── package.json
 │
 └── README.md
 
